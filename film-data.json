@@ -1,0 +1,5235 @@
+{
+  "captured": "2026-12-08",
+  "films": [
+    {
+      "title": "The Parent Trap",
+      "slug": "the-parent-trap-1998",
+      "year": 1998,
+      "rating": 5,
+      "average": 3.83,
+      "genres": [
+        "Family",
+        "Romance",
+        "Comedy"
+      ],
+      "directors": [
+        "Nancy Meyers"
+      ],
+      "cast": [
+        "Lindsay Lohan",
+        "Dennis Quaid",
+        "Natasha Richardson",
+        "Elaine Hendrix",
+        "Lisa Ann Walter"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Nice Guys",
+      "slug": "the-nice-guys",
+      "year": 2016,
+      "rating": 4.5,
+      "average": 3.83,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "directors": [
+        "Shane Black"
+      ],
+      "cast": [
+        "Russell Crowe",
+        "Ryan Gosling",
+        "Angourie Rice",
+        "Matt Bomer",
+        "Margaret Qualley"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Sentimental Value",
+      "slug": "sentimental-value-2025",
+      "year": 2025,
+      "rating": 4.5,
+      "average": 4.15,
+      "genres": [
+        "Drama"
+      ],
+      "directors": [
+        "Joachim Trier"
+      ],
+      "cast": [
+        "Renate Reinsve",
+        "Stellan Skarsgård",
+        "Inga Ibsdotter Lilleaas",
+        "Elle Fanning",
+        "Anders Danielsen Lie"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Sense and Sensibility",
+      "slug": "sense-and-sensibility-2026",
+      "year": 2026,
+      "rating": 4.5,
+      "average": 3.95,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "directors": [
+        "Georgia Oakley"
+      ],
+      "cast": [
+        "Daisy Edgar-Jones",
+        "Esmé Creed-Miles",
+        "Caitríona Balfe",
+        "George MacKay",
+        "Herbert Nordrum"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Palo Alto",
+      "slug": "palo-alto",
+      "year": 2013,
+      "rating": 2.5,
+      "average": 3.13,
+      "genres": [
+        "Drama"
+      ],
+      "directors": [
+        "Gia Coppola"
+      ],
+      "cast": [
+        "Emma Roberts",
+        "Jack Kilmer",
+        "Nat Wolff",
+        "James Franco",
+        "Zoe Levin"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "27 Dresses",
+      "slug": "27-dresses",
+      "year": 2008,
+      "rating": 3.5,
+      "average": 3.5,
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "directors": [
+        "Anne Fletcher"
+      ],
+      "cast": [
+        "Katherine Heigl",
+        "James Marsden",
+        "Malin Åkerman",
+        "Judy Greer",
+        "Edward Burns"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "A Beautiful Mind",
+      "slug": "a-beautiful-mind",
+      "year": 2001,
+      "rating": 2,
+      "average": 3.89,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "directors": [
+        "Ron Howard"
+      ],
+      "cast": [
+        "Russell Crowe",
+        "Jennifer Connelly",
+        "Ed Harris",
+        "Paul Bettany",
+        "Christopher Plummer"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Kneecap",
+      "slug": "kneecap",
+      "year": 2024,
+      "rating": 4.5,
+      "average": 4.08,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Music"
+      ],
+      "directors": [
+        "Rich Peppiatt"
+      ],
+      "cast": [
+        "Móglaí Bap",
+        "Mo Chara",
+        "DJ Próvaí",
+        "Josie Walker",
+        "Fionnuala Flaherty"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "La La Land",
+      "slug": "la-la-land",
+      "year": 2016,
+      "rating": 4,
+      "average": 4.13,
+      "genres": [
+        "Drama",
+        "Comedy",
+        "Romance"
+      ],
+      "directors": [
+        "Damien Chazelle"
+      ],
+      "cast": [
+        "Ryan Gosling",
+        "Emma Stone",
+        "John Legend",
+        "Rosemarie DeWitt",
+        "Finn Wittrock"
+      ],
+      "entries": 2
+    },
+    {
+      "title": "You Can See Everything",
+      "slug": "you-can-see-everything",
+      "year": 2026,
+      "rating": 4.5,
+      "average": 4.6,
+      "genres": [
+        "Documentary"
+      ],
+      "directors": [
+        "Nathan Fielder",
+        "Lance Oppenheim"
+      ],
+      "cast": [
+        "Elizabeth Holmes",
+        "Nathan Fielder",
+        "Billy Evans",
+        "Amanda Seyfried",
+        "Christopher Abbott"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Notebook",
+      "slug": "the-notebook",
+      "year": 2004,
+      "rating": 5,
+      "average": 3.89,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "directors": [
+        "Nick Cassavetes"
+      ],
+      "cast": [
+        "Ryan Gosling",
+        "Rachel McAdams",
+        "Gena Rowlands",
+        "James Garner",
+        "Joan Allen"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Grown Ups 2",
+      "slug": "grown-ups-2",
+      "year": 2013,
+      "rating": 5,
+      "average": 2.99,
+      "genres": [
+        "Comedy"
+      ],
+      "directors": [
+        "Dennis Dugan"
+      ],
+      "cast": [
+        "Adam Sandler",
+        "Kevin James",
+        "Chris Rock",
+        "David Spade",
+        "Salma Hayek Pinault"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Grown Ups",
+      "slug": "grown-ups",
+      "year": 2010,
+      "rating": 4,
+      "average": 3.4,
+      "genres": [
+        "Comedy"
+      ],
+      "directors": [
+        "Dennis Dugan"
+      ],
+      "cast": [
+        "Adam Sandler",
+        "Kevin James",
+        "Chris Rock",
+        "David Spade",
+        "Rob Schneider"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "A Cinderella Story",
+      "slug": "a-cinderella-story",
+      "year": 2004,
+      "rating": 3,
+      "average": 3.46,
+      "genres": [
+        "Family",
+        "Comedy",
+        "Romance"
+      ],
+      "directors": [
+        "Mark Rosman"
+      ],
+      "cast": [
+        "Hilary Duff",
+        "Chad Michael Murray",
+        "Jennifer Coolidge",
+        "Dan Byrd",
+        "Regina King"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Silver Linings Playbook",
+      "slug": "silver-linings-playbook",
+      "year": 2012,
+      "rating": 4,
+      "average": 3.75,
+      "genres": [
+        "Romance",
+        "Drama",
+        "Comedy"
+      ],
+      "directors": [
+        "David O. Russell"
+      ],
+      "cast": [
+        "Bradley Cooper",
+        "Jennifer Lawrence",
+        "Robert De Niro",
+        "Jacki Weaver",
+        "Anupam Kher"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Footloose",
+      "slug": "footloose-2011",
+      "year": 2011,
+      "rating": 2.5,
+      "average": 2.98,
+      "genres": [
+        "Music",
+        "Drama",
+        "Romance"
+      ],
+      "directors": [
+        "Craig Brewer"
+      ],
+      "cast": [
+        "Dennis Quaid",
+        "Kenny Wormald",
+        "Julianne Hough",
+        "Andie MacDowell",
+        "Miles Teller"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Resident Evil",
+      "slug": "resident-evil-2026",
+      "year": 2026,
+      "rating": 3.5,
+      "average": 3.72,
+      "genres": [
+        "Horror",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "directors": [
+        "Zach Cregger"
+      ],
+      "cast": [
+        "Austin Abrams",
+        "Paul Walter Hauser",
+        "Kali Reis",
+        "Zach Cherry",
+        "Johnno Wilson"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "D.E.B.S.",
+      "slug": "debs",
+      "year": 2004,
+      "rating": 2,
+      "average": 3.76,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Romance"
+      ],
+      "directors": [
+        "Angela Robinson"
+      ],
+      "cast": [
+        "Sara Foster",
+        "Jordana Brewster",
+        "Meagan Good",
+        "Devon Aoki",
+        "Jill Ritchie"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Manchester by the Sea",
+      "slug": "manchester-by-the-sea",
+      "year": 2016,
+      "rating": 1,
+      "average": 4.14,
+      "genres": [
+        "Drama"
+      ],
+      "directors": [
+        "Kenneth Lonergan"
+      ],
+      "cast": [
+        "Casey Affleck",
+        "Lucas Hedges",
+        "Michelle Williams",
+        "Kyle Chandler",
+        "C.J. Wilson"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Zack and Miri Make a Porno",
+      "slug": "zack-and-miri-make-a-porno",
+      "year": 2008,
+      "rating": 1.5,
+      "average": 2.85,
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "directors": [
+        "Kevin Smith"
+      ],
+      "cast": [
+        "Seth Rogen",
+        "Elizabeth Banks",
+        "Craig Robinson",
+        "Gerry Bednob",
+        "Edward Janda"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Nirvanna the Band the Show the Movie",
+      "slug": "nirvanna-the-band-the-show-the-movie",
+      "year": 2025,
+      "rating": 3.5,
+      "average": 4.2,
+      "genres": [
+        "Comedy",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "directors": [
+        "Matt Johnson"
+      ],
+      "cast": [
+        "Matt Johnson",
+        "Jay McCarrol",
+        "Ben Petrie",
+        "Ethan Eng",
+        "Michael Scott"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Hunger Games: Catching Fire",
+      "slug": "the-hunger-games-catching-fire",
+      "year": 2013,
+      "rating": 1,
+      "average": 4.02,
+      "genres": [
+        "Science Fiction",
+        "Adventure",
+        "Action"
+      ],
+      "directors": [
+        "Francis Lawrence"
+      ],
+      "cast": [
+        "Jennifer Lawrence",
+        "Josh Hutcherson",
+        "Liam Hemsworth",
+        "Woody Harrelson",
+        "Elizabeth Banks"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "American Hustle",
+      "slug": "american-hustle",
+      "year": 2013,
+      "rating": 2,
+      "average": 3.36,
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "directors": [
+        "David O. Russell"
+      ],
+      "cast": [
+        "Christian Bale",
+        "Bradley Cooper",
+        "Amy Adams",
+        "Jeremy Renner",
+        "Jennifer Lawrence"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Wild Horse Nine",
+      "slug": "wild-horse-nine",
+      "year": 2026,
+      "rating": 4.5,
+      "average": 4.14,
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Thriller"
+      ],
+      "directors": [
+        "Martin McDonagh"
+      ],
+      "cast": [
+        "John Malkovich",
+        "Sam Rockwell",
+        "Steve Buscemi",
+        "Mariana di Girolamo",
+        "Ailín Salas"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Primetime",
+      "slug": "primetime-2026",
+      "year": 2026,
+      "rating": 3.5,
+      "average": 3.61,
+      "genres": [
+        "Drama",
+        "Thriller",
+        "Crime"
+      ],
+      "directors": [
+        "Lance Oppenheim"
+      ],
+      "cast": [
+        "Robert Pattinson",
+        "Merritt Wever",
+        "Skyler Gisondo",
+        "Matthew Maher",
+        "Phoebe Bridgers"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "17 Again",
+      "slug": "17-again",
+      "year": 2009,
+      "rating": 4,
+      "average": 2.91,
+      "genres": [
+        "Comedy",
+        "Fantasy"
+      ],
+      "directors": [
+        "Burr Steers"
+      ],
+      "cast": [
+        "Zac Efron",
+        "Leslie Mann",
+        "Thomas Lennon",
+        "Michelle Trachtenberg",
+        "Sterling Knight"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Red Dawn",
+      "slug": "red-dawn",
+      "year": 1984,
+      "rating": 2.5,
+      "average": 2.99,
+      "genres": [
+        "Thriller",
+        "Drama",
+        "War"
+      ],
+      "directors": [
+        "John Milius"
+      ],
+      "cast": [
+        "Patrick Swayze",
+        "Charlie Sheen",
+        "C. Thomas Howell",
+        "Lea Thompson",
+        "Darren Dalton"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Drive – The Pretenders",
+      "slug": "drive-the-pretenders",
+      "year": 2026,
+      "rating": 2,
+      "average": 2.45,
+      "genres": [
+        "Thriller",
+        "Romance"
+      ],
+      "directors": [
+        "Sergej Moya"
+      ],
+      "cast": [
+        "Lisa-Marie Koroll",
+        "Amin Baahmed",
+        "Gustav Schmidt",
+        "Mišel Matičević",
+        "Lucie Heinze"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Bridget Jones’s Diary",
+      "slug": "bridget-joness-diary",
+      "year": 2001,
+      "rating": 4,
+      "average": 3.49,
+      "genres": [
+        "Drama",
+        "Comedy",
+        "Romance"
+      ],
+      "directors": [
+        "Sharon Maguire"
+      ],
+      "cast": [
+        "Renée Zellweger",
+        "Colin Firth",
+        "Hugh Grant",
+        "Jim Broadbent",
+        "Gemma Jones"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Ice Age: The Meltdown",
+      "slug": "ice-age-the-meltdown",
+      "year": 2006,
+      "rating": 4,
+      "average": 3.21,
+      "genres": [
+        "Adventure",
+        "Family",
+        "Comedy",
+        "Animation"
+      ],
+      "directors": [
+        "Carlos Saldanha"
+      ],
+      "cast": [
+        "Ray Romano",
+        "John Leguizamo",
+        "Denis Leary",
+        "Queen Latifah",
+        "Seann William Scott"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Ice Age",
+      "slug": "ice-age",
+      "year": 2002,
+      "rating": 3.5,
+      "average": 3.62,
+      "genres": [
+        "Comedy",
+        "Adventure",
+        "Family",
+        "Animation"
+      ],
+      "directors": [
+        "Chris Wedge"
+      ],
+      "cast": [
+        "Ray Romano",
+        "John Leguizamo",
+        "Denis Leary",
+        "Goran Višnjić",
+        "Jack Black"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Letters to Juliet",
+      "slug": "letters-to-juliet",
+      "year": 2010,
+      "rating": 2,
+      "average": 3.41,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Drama"
+      ],
+      "directors": [
+        "Gary Winick"
+      ],
+      "cast": [
+        "Amanda Seyfried",
+        "Christopher Egan",
+        "Gael García Bernal",
+        "Vanessa Redgrave",
+        "Franco Nero"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "How to Lose a Guy in 10 Days",
+      "slug": "how-to-lose-a-guy-in-10-days",
+      "year": 2003,
+      "rating": 5,
+      "average": 3.83,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "directors": [
+        "Donald Petrie"
+      ],
+      "cast": [
+        "Kate Hudson",
+        "Matthew McConaughey",
+        "Adam Goldberg",
+        "Bebe Neuwirth",
+        "Michael Michele"
+      ],
+      "entries": 2
+    },
+    {
+      "title": "The Uprising",
+      "slug": "the-uprising-2026",
+      "year": 2026,
+      "rating": 1.5,
+      "average": 2.82,
+      "genres": [
+        "Drama",
+        "Action",
+        "History"
+      ],
+      "directors": [
+        "Paul Greengrass"
+      ],
+      "cast": [
+        "Andrew Garfield",
+        "Jamie Bell",
+        "Stephen Dillane",
+        "Woody Norman",
+        "Tom Hollander"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "One Night Only",
+      "slug": "one-night-only-2026",
+      "year": 2026,
+      "rating": 2,
+      "average": 2.71,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "directors": [
+        "Will Gluck"
+      ],
+      "cast": [
+        "Monica Barbaro",
+        "Callum Turner",
+        "Maya Hawke",
+        "King Princess",
+        "Molly Ringwald"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Wicker",
+      "slug": "wicker",
+      "year": 2026,
+      "rating": 2,
+      "average": 3.64,
+      "genres": [
+        "Fantasy",
+        "Comedy",
+        "Romance"
+      ],
+      "directors": [
+        "Eleanor Wilson",
+        "Alex Huston Fischer"
+      ],
+      "cast": [
+        "Olivia Colman",
+        "Alexander Skarsgård",
+        "Peter Dinklage",
+        "Elizabeth Debicki",
+        "Marli Siu"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Insidious: Out of the Further",
+      "slug": "insidious-out-of-the-further",
+      "year": 2026,
+      "rating": 1.5,
+      "average": 2.71,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "directors": [
+        "Jacob Chase"
+      ],
+      "cast": [
+        "Amelia Eve",
+        "Island Austin",
+        "Brandon Perea",
+        "Lin Shaye",
+        "Maisie Richardson-Sellers"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Tony",
+      "slug": "tony-2026",
+      "year": 2026,
+      "rating": 2,
+      "average": 3.77,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "directors": [
+        "Matt Johnson"
+      ],
+      "cast": [
+        "Dominic Sessa",
+        "Antonio Banderas",
+        "Emilia Jones",
+        "Stavros Halkias",
+        "Leo Woodall"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Haunted Mansion",
+      "slug": "haunted-mansion-2023",
+      "year": 2023,
+      "rating": 3.5,
+      "average": 2.67,
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Drama"
+      ],
+      "directors": [
+        "Justin Simien"
+      ],
+      "cast": [
+        "Rosario Dawson",
+        "Chase W. Dillon",
+        "LaKeith Stanfield",
+        "Owen Wilson",
+        "Tiffany Haddish"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Marty Supreme",
+      "slug": "marty-supreme",
+      "year": 2025,
+      "rating": 4,
+      "average": 4,
+      "genres": [
+        "Thriller",
+        "Drama"
+      ],
+      "directors": [
+        "Josh Safdie"
+      ],
+      "cast": [
+        "Timothée Chalamet",
+        "Gwyneth Paltrow",
+        "Odessa A'zion",
+        "Kevin O'Leary",
+        "Tyler, The Creator"
+      ],
+      "entries": 2
+    },
+    {
+      "title": "You, Me and Dupree",
+      "slug": "you-me-and-dupree",
+      "year": 2006,
+      "rating": 1,
+      "average": 2.5,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "directors": [
+        "Anthony Russo",
+        "Joe Russo"
+      ],
+      "cast": [
+        "Owen Wilson",
+        "Kate Hudson",
+        "Matt Dillon",
+        "Michael Douglas",
+        "Seth Rogen"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Gnomeo & Juliet",
+      "slug": "gnomeo-juliet",
+      "year": 2011,
+      "rating": 4,
+      "average": 3.02,
+      "genres": [
+        "Animation",
+        "Family"
+      ],
+      "directors": [
+        "Kelly Asbury"
+      ],
+      "cast": [
+        "James McAvoy",
+        "Emily Blunt",
+        "Michael Caine",
+        "Maggie Smith",
+        "Julie Walters"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Penelope",
+      "slug": "penelope",
+      "year": 2006,
+      "rating": 2,
+      "average": 3.3,
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "directors": [
+        "Mark Palansky"
+      ],
+      "cast": [
+        "Christina Ricci",
+        "James McAvoy",
+        "Catherine O'Hara",
+        "Peter Dinklage",
+        "Richard E. Grant"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Matilda",
+      "slug": "matilda",
+      "year": 1996,
+      "rating": 2.5,
+      "average": 3.79,
+      "genres": [
+        "Family",
+        "Comedy",
+        "Fantasy"
+      ],
+      "directors": [
+        "Danny DeVito"
+      ],
+      "cast": [
+        "Mara Wilson",
+        "Danny DeVito",
+        "Rhea Perlman",
+        "Embeth Davidtz",
+        "Pam Ferris"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Ready or Not 2: Here I Come",
+      "slug": "ready-or-not-2-here-i-come",
+      "year": 2026,
+      "rating": 2.5,
+      "average": 3.27,
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "directors": [
+        "Matt Bettinelli-Olpin",
+        "Tyler Gillett"
+      ],
+      "cast": [
+        "Samara Weaving",
+        "Kathryn Newton",
+        "Sarah Michelle Gellar",
+        "Shawn Hatosy",
+        "Elijah Wood"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Ready or Not",
+      "slug": "ready-or-not-2019",
+      "year": 2019,
+      "rating": 3,
+      "average": 3.5,
+      "genres": [
+        "Horror",
+        "Comedy"
+      ],
+      "directors": [
+        "Matt Bettinelli-Olpin",
+        "Tyler Gillett"
+      ],
+      "cast": [
+        "Samara Weaving",
+        "Adam Brody",
+        "Mark O'Brien",
+        "Henry Czerny",
+        "Andie MacDowell"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Doctor Sleep",
+      "slug": "doctor-sleep",
+      "year": 2019,
+      "rating": 1.5,
+      "average": 3.39,
+      "genres": [
+        "Horror",
+        "Fantasy"
+      ],
+      "directors": [
+        "Mike Flanagan"
+      ],
+      "cast": [
+        "Ewan McGregor",
+        "Rebecca Ferguson",
+        "Kyliegh Curran",
+        "Cliff Curtis",
+        "Zahn McClarnon"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "It",
+      "slug": "it-2017",
+      "year": 2017,
+      "rating": 5,
+      "average": 3.49,
+      "genres": [
+        "Drama",
+        "Thriller",
+        "Horror"
+      ],
+      "directors": [
+        "Andy Muschietti"
+      ],
+      "cast": [
+        "Jaeden Martell",
+        "Jeremy Ray Taylor",
+        "Sophia Lillis",
+        "Finn Wolfhard",
+        "Chosen Jacobs"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Love of Your Life",
+      "slug": "love-of-your-life",
+      "year": 2026,
+      "rating": 2.5,
+      "average": 3.37,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "directors": [
+        "Rachel Morrison"
+      ],
+      "cast": [
+        "Margaret Qualley",
+        "Gabriel Basso",
+        "Aaron Pierre",
+        "Patrick Schwarzenegger",
+        "Catherine Keener"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Judge",
+      "slug": "the-judge-2014",
+      "year": 2014,
+      "rating": 2,
+      "average": 3.45,
+      "genres": [
+        "Drama"
+      ],
+      "directors": [
+        "David Dobkin"
+      ],
+      "cast": [
+        "Robert Downey Jr.",
+        "Robert Duvall",
+        "Vera Farmiga",
+        "Vincent D'Onofrio",
+        "Jeremy Strong"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Women",
+      "slug": "the-women-2008",
+      "year": 2008,
+      "rating": 1.5,
+      "average": 2.76,
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "directors": [
+        "Diane English"
+      ],
+      "cast": [
+        "Meg Ryan",
+        "Annette Bening",
+        "Debra Messing",
+        "Jada Pinkett Smith",
+        "Eva Mendes"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "10 Years",
+      "slug": "10-years",
+      "year": 2011,
+      "rating": 2.5,
+      "average": 2.88,
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "directors": [
+        "Jamie Linden"
+      ],
+      "cast": [
+        "Channing Tatum",
+        "Jenna Dewan",
+        "Justin Long",
+        "Max Minghella",
+        "Oscar Isaac"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Pearl Harbor",
+      "slug": "pearl-harbor",
+      "year": 2001,
+      "rating": 1,
+      "average": 3.07,
+      "genres": [
+        "War",
+        "Drama"
+      ],
+      "directors": [
+        "Michael Bay"
+      ],
+      "cast": [
+        "Ben Affleck",
+        "Josh Hartnett",
+        "Kate Beckinsale",
+        "William Lee Scott",
+        "Greg Zola"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Marriage Story",
+      "slug": "marriage-story-2019",
+      "year": 2019,
+      "rating": 4.5,
+      "average": 4.02,
+      "genres": [
+        "Drama"
+      ],
+      "directors": [
+        "Noah Baumbach"
+      ],
+      "cast": [
+        "Adam Driver",
+        "Scarlett Johansson",
+        "Laura Dern",
+        "Alan Alda",
+        "Ray Liotta"
+      ],
+      "entries": 2
+    },
+    {
+      "title": "The Ministry of Ungentlemanly Warfare",
+      "slug": "the-ministry-of-ungentlemanly-warfare",
+      "year": 2024,
+      "rating": 2,
+      "average": 3.22,
+      "genres": [
+        "Action",
+        "Comedy",
+        "War"
+      ],
+      "directors": [
+        "Guy Ritchie"
+      ],
+      "cast": [
+        "Henry Cavill",
+        "Eiza González",
+        "Alan Ritchson",
+        "Henry Golding",
+        "Cary Elwes"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Nosferatu",
+      "slug": "nosferatu-2024",
+      "year": 2024,
+      "rating": 4,
+      "average": 3.65,
+      "genres": [
+        "Fantasy",
+        "Horror"
+      ],
+      "directors": [
+        "Robert Eggers"
+      ],
+      "cast": [
+        "Lily-Rose Depp",
+        "Nicholas Hoult",
+        "Bill Skarsgård",
+        "Aaron Taylor-Johnson",
+        "Willem Dafoe"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Whisper Man",
+      "slug": "the-whisper-man",
+      "year": 2026,
+      "rating": 2,
+      "average": 2.69,
+      "genres": [
+        "Drama",
+        "Crime",
+        "Thriller"
+      ],
+      "directors": [
+        "James Ashcroft"
+      ],
+      "cast": [
+        "Robert De Niro",
+        "Michelle Monaghan",
+        "Adam Scott",
+        "Acston Luca Porto",
+        "Michael Keaton"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Wedding Planner",
+      "slug": "the-wedding-planner",
+      "year": 2001,
+      "rating": 1.5,
+      "average": 2.72,
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "directors": [
+        "Adam Shankman"
+      ],
+      "cast": [
+        "Jennifer Lopez",
+        "Matthew McConaughey",
+        "Justin Chambers",
+        "Joanna Gleason",
+        "Lou Myers"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Pride & Prejudice",
+      "slug": "pride-prejudice",
+      "year": 2005,
+      "rating": 5,
+      "average": 4.15,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "directors": [
+        "Joe Wright"
+      ],
+      "cast": [
+        "Keira Knightley",
+        "Matthew Macfadyen",
+        "Brenda Blethyn",
+        "Rosamund Pike",
+        "Carey Mulligan"
+      ],
+      "entries": 3
+    },
+    {
+      "title": "Night at the Museum",
+      "slug": "night-at-the-museum",
+      "year": 2006,
+      "rating": 3.5,
+      "average": 3.43,
+      "genres": [
+        "Fantasy",
+        "Family",
+        "Comedy"
+      ],
+      "directors": [
+        "Shawn Levy"
+      ],
+      "cast": [
+        "Ben Stiller",
+        "Carla Gugino",
+        "Dick Van Dyke",
+        "Mickey Rooney",
+        "Bill Cobbs"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Sweetest Thing",
+      "slug": "the-sweetest-thing",
+      "year": 2002,
+      "rating": 4,
+      "average": 2.87,
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "directors": [
+        "Roger Kumble"
+      ],
+      "cast": [
+        "Cameron Diaz",
+        "Christina Applegate",
+        "Thomas Jane",
+        "Selma Blair",
+        "Jason Bateman"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Flushed Away",
+      "slug": "flushed-away",
+      "year": 2006,
+      "rating": 4,
+      "average": 3.26,
+      "genres": [
+        "Family",
+        "Adventure",
+        "Comedy",
+        "Animation"
+      ],
+      "directors": [
+        "David Bowers",
+        "Sam Fell"
+      ],
+      "cast": [
+        "Hugh Jackman",
+        "Kate Winslet",
+        "Ian McKellen",
+        "Jean Reno",
+        "Bill Nighy"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Love Hypothesis",
+      "slug": "the-love-hypothesis",
+      "year": 2026,
+      "rating": 2,
+      "average": 3.11,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "directors": [
+        "Claire Scanlon"
+      ],
+      "cast": [
+        "Lili Reinhart",
+        "Tom Bateman",
+        "Rachel Marsh",
+        "Arty Froushan",
+        "Jaboukie Young-White"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Dark Shadows",
+      "slug": "dark-shadows",
+      "year": 2012,
+      "rating": 1.5,
+      "average": 2.88,
+      "genres": [
+        "Comedy",
+        "Fantasy"
+      ],
+      "directors": [
+        "Tim Burton"
+      ],
+      "cast": [
+        "Johnny Depp",
+        "Michelle Pfeiffer",
+        "Eva Green",
+        "Helena Bonham Carter",
+        "Chloë Grace Moretz"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "John Tucker Must Die",
+      "slug": "john-tucker-must-die",
+      "year": 2006,
+      "rating": 1.5,
+      "average": 3.17,
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "directors": [
+        "Betty Thomas"
+      ],
+      "cast": [
+        "Jesse Metcalfe",
+        "Brittany Snow",
+        "Ashanti",
+        "Sophia Bush",
+        "Arielle Kebbel"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "She’s the Man",
+      "slug": "shes-the-man",
+      "year": 2006,
+      "rating": 4.5,
+      "average": 3.54,
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "directors": [
+        "Andy Fickman"
+      ],
+      "cast": [
+        "Amanda Bynes",
+        "Channing Tatum",
+        "Laura Ramsey",
+        "Vinnie Jones",
+        "David Cross"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Mystic Pizza",
+      "slug": "mystic-pizza",
+      "year": 1988,
+      "rating": 4,
+      "average": 3.29,
+      "genres": [
+        "Drama",
+        "Comedy",
+        "Romance"
+      ],
+      "directors": [
+        "Donald Petrie"
+      ],
+      "cast": [
+        "Julia Roberts",
+        "Annabeth Gish",
+        "Lili Taylor",
+        "Vincent D'Onofrio",
+        "William R. Moses"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Thunderbolts*",
+      "slug": "thunderbolts",
+      "year": 2025,
+      "rating": 2.5,
+      "average": 3.55,
+      "genres": [
+        "Science Fiction",
+        "Adventure",
+        "Action"
+      ],
+      "directors": [
+        "Jake Schreier"
+      ],
+      "cast": [
+        "Florence Pugh",
+        "Sebastian Stan",
+        "Julia Louis-Dreyfus",
+        "Lewis Pullman",
+        "David Harbour"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Ghosts of Girlfriends Past",
+      "slug": "ghosts-of-girlfriends-past",
+      "year": 2009,
+      "rating": 2.5,
+      "average": 2.6,
+      "genres": [
+        "Romance",
+        "Fantasy",
+        "Comedy"
+      ],
+      "directors": [
+        "Mark Waters"
+      ],
+      "cast": [
+        "Matthew McConaughey",
+        "Jennifer Garner",
+        "Michael Douglas",
+        "Breckin Meyer",
+        "Lacey Chabert"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Ma",
+      "slug": "ma-2019",
+      "year": 2019,
+      "rating": 3,
+      "average": 2.56,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "directors": [
+        "Tate Taylor"
+      ],
+      "cast": [
+        "Octavia Spencer",
+        "Juliette Lewis",
+        "Diana Silvers",
+        "McKaley Miller",
+        "Corey Fogelmanis"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Cabin in the Woods",
+      "slug": "the-cabin-in-the-woods",
+      "year": 2011,
+      "rating": 3,
+      "average": 3.36,
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "directors": [
+        "Drew Goddard"
+      ],
+      "cast": [
+        "Kristen Connolly",
+        "Fran Kranz",
+        "Chris Hemsworth",
+        "Jesse Williams",
+        "Anna Hutchison"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "After We Collided",
+      "slug": "after-we-collided",
+      "year": 2020,
+      "rating": 1.5,
+      "average": 1.72,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "directors": [
+        "Roger Kumble"
+      ],
+      "cast": [
+        "Josephine Langford",
+        "Hero Fiennes Tiffin",
+        "Dylan Sprouse",
+        "Louise Lombard",
+        "Charlie Weber"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "After",
+      "slug": "after-2019",
+      "year": 2019,
+      "rating": 1,
+      "average": 1.81,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "directors": [
+        "Jenny Gage"
+      ],
+      "cast": [
+        "Josephine Langford",
+        "Hero Fiennes Tiffin",
+        "Shane Paul McGhie",
+        "Khadijha Red Thunder",
+        "Dylan Arnold"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Holes",
+      "slug": "holes",
+      "year": 2003,
+      "rating": 3,
+      "average": 3.56,
+      "genres": [
+        "Drama",
+        "Comedy",
+        "Adventure",
+        "Family"
+      ],
+      "directors": [
+        "Andrew Davis"
+      ],
+      "cast": [
+        "Shia LaBeouf",
+        "Sigourney Weaver",
+        "Jon Voight",
+        "Patricia Arquette",
+        "Tim Blake Nelson"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Coyote Ugly",
+      "slug": "coyote-ugly",
+      "year": 2000,
+      "rating": 3,
+      "average": 3.26,
+      "genres": [
+        "Romance",
+        "Music",
+        "Comedy",
+        "Drama"
+      ],
+      "directors": [
+        "David McNally"
+      ],
+      "cast": [
+        "Piper Perabo",
+        "Maria Bello",
+        "Bridget Moynahan",
+        "Tyra Banks",
+        "Izabella Miko"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Past Lives",
+      "slug": "past-lives",
+      "year": 2023,
+      "rating": 3.5,
+      "average": 4.16,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "directors": [
+        "Celine Song"
+      ],
+      "cast": [
+        "Greta Lee",
+        "Teo Yoo",
+        "John Magaro",
+        "Moon Seung-ah",
+        "Leem Seung-min"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Mamma Mia!",
+      "slug": "mamma-mia",
+      "year": 2008,
+      "rating": 5,
+      "average": 3.87,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "directors": [
+        "Phyllida Lloyd"
+      ],
+      "cast": [
+        "Amanda Seyfried",
+        "Meryl Streep",
+        "Pierce Brosnan",
+        "Colin Firth",
+        "Stellan Skarsgård"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "How to Be Single",
+      "slug": "how-to-be-single",
+      "year": 2016,
+      "rating": 3.5,
+      "average": 2.84,
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "directors": [
+        "Christian Ditter"
+      ],
+      "cast": [
+        "Dakota Johnson",
+        "Rebel Wilson",
+        "Leslie Mann",
+        "Alison Brie",
+        "Damon Wayans Jr."
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Sliding Doors",
+      "slug": "sliding-doors",
+      "year": 1998,
+      "rating": 2.5,
+      "average": 3.08,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Drama"
+      ],
+      "directors": [
+        "Peter Howitt"
+      ],
+      "cast": [
+        "Gwyneth Paltrow",
+        "John Hannah",
+        "John Lynch",
+        "Jeanne Tripplehorn",
+        "Zara Turner"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The First Wives Club",
+      "slug": "the-first-wives-club",
+      "year": 1996,
+      "rating": 4,
+      "average": 3.72,
+      "genres": [
+        "Comedy"
+      ],
+      "directors": [
+        "Hugh Wilson"
+      ],
+      "cast": [
+        "Goldie Hawn",
+        "Bette Midler",
+        "Diane Keaton",
+        "Maggie Smith",
+        "Sarah Jessica Parker"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "There Will Be Blood",
+      "slug": "there-will-be-blood",
+      "year": 2007,
+      "rating": 4,
+      "average": 4.46,
+      "genres": [
+        "Drama"
+      ],
+      "directors": [
+        "Paul Thomas Anderson"
+      ],
+      "cast": [
+        "Daniel Day-Lewis",
+        "Paul Dano",
+        "Kevin J. O'Connor",
+        "Ciarán Hinds",
+        "Sydney McCallister"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "12 Angry Men",
+      "slug": "12-angry-men",
+      "year": 1957,
+      "rating": 4,
+      "average": 4.63,
+      "genres": [
+        "Drama"
+      ],
+      "directors": [
+        "Sidney Lumet"
+      ],
+      "cast": [
+        "Martin Balsam",
+        "John Fiedler",
+        "Lee J. Cobb",
+        "E.G. Marshall",
+        "Jack Klugman"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "X",
+      "slug": "x-2022",
+      "year": 2022,
+      "rating": 4,
+      "average": 3.39,
+      "genres": [
+        "Horror"
+      ],
+      "directors": [
+        "Ti West"
+      ],
+      "cast": [
+        "Mia Goth",
+        "Jenna Ortega",
+        "Brittany Snow",
+        "Kid Cudi",
+        "Martin Henderson"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "After the Sunset",
+      "slug": "after-the-sunset",
+      "year": 2004,
+      "rating": 2,
+      "average": 2.79,
+      "genres": [
+        "Crime",
+        "Comedy",
+        "Action",
+        "Drama"
+      ],
+      "directors": [
+        "Brett Ratner"
+      ],
+      "cast": [
+        "Pierce Brosnan",
+        "Salma Hayek Pinault",
+        "Woody Harrelson",
+        "Don Cheadle",
+        "Naomie Harris"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Ponyo",
+      "slug": "ponyo",
+      "year": 2008,
+      "rating": 3.5,
+      "average": 4.14,
+      "genres": [
+        "Animation",
+        "Family",
+        "Fantasy"
+      ],
+      "directors": [
+        "Hayao Miyazaki"
+      ],
+      "cast": [
+        "Yuria Kozuki",
+        "Hiroki Doi",
+        "George Tokoro",
+        "Tomoko Yamaguchi",
+        "Yuki Amami"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Elephant",
+      "slug": "elephant-2003",
+      "year": 2003,
+      "rating": 3,
+      "average": 3.43,
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "directors": [
+        "Gus Van Sant"
+      ],
+      "cast": [
+        "Alex Frost",
+        "Eric Deulen",
+        "John Robinson",
+        "Elias McConnell",
+        "Jordan Taylor"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Die My Love",
+      "slug": "die-my-love",
+      "year": 2025,
+      "rating": 3,
+      "average": 3.17,
+      "genres": [
+        "Drama"
+      ],
+      "directors": [
+        "Lynne Ramsay"
+      ],
+      "cast": [
+        "Jennifer Lawrence",
+        "Robert Pattinson",
+        "Sissy Spacek",
+        "LaKeith Stanfield",
+        "Nick Nolte"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Eternity",
+      "slug": "eternity-2025-1",
+      "year": 2025,
+      "rating": 3.5,
+      "average": 3.71,
+      "genres": [
+        "Romance",
+        "Drama",
+        "Comedy"
+      ],
+      "directors": [
+        "David Freyne"
+      ],
+      "cast": [
+        "Elizabeth Olsen",
+        "Miles Teller",
+        "Callum Turner",
+        "Da'Vine Joy Randolph",
+        "John Early"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Moonlight",
+      "slug": "moonlight-2016",
+      "year": 2016,
+      "rating": 4.5,
+      "average": 4.2,
+      "genres": [
+        "Drama"
+      ],
+      "directors": [
+        "Barry Jenkins"
+      ],
+      "cast": [
+        "Trevante Rhodes",
+        "André Holland",
+        "Janelle Monáe",
+        "Ashton Sanders",
+        "Jharrel Jerome"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Breakfast at Tiffany’s",
+      "slug": "breakfast-at-tiffanys",
+      "year": 1961,
+      "rating": 4,
+      "average": 3.81,
+      "genres": [
+        "Romance",
+        "Drama",
+        "Comedy"
+      ],
+      "directors": [
+        "Blake Edwards"
+      ],
+      "cast": [
+        "Audrey Hepburn",
+        "George Peppard",
+        "Patricia Neal",
+        "Buddy Ebsen",
+        "Martin Balsam"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Tramps",
+      "slug": "tramps-2016",
+      "year": 2016,
+      "rating": 4,
+      "average": 3.27,
+      "genres": [
+        "Romance",
+        "Drama",
+        "Comedy"
+      ],
+      "directors": [
+        "Adam Leon"
+      ],
+      "cast": [
+        "Callum Turner",
+        "Grace Van Patten",
+        "Michal Vondel",
+        "Mike Birbiglia",
+        "Louis Cancelmi"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Barbie in the 12 Dancing Princesses",
+      "slug": "barbie-in-the-12-dancing-princesses",
+      "year": 2006,
+      "rating": 4,
+      "average": 4.02,
+      "genres": [
+        "Family",
+        "Animation"
+      ],
+      "directors": [
+        "Greg Richardson"
+      ],
+      "cast": [
+        "Kelly Sheridan",
+        "Catherine O'Hara",
+        "Christopher Gaze",
+        "Nicole Oliver",
+        "Jennifer Copping"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Last Sunrise",
+      "slug": "the-last-sunrise-2026",
+      "year": 2026,
+      "rating": 2.5,
+      "average": 2.69,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "directors": [
+        "Carlson Young"
+      ],
+      "cast": [
+        "Maia Reficco",
+        "Fernando Lindez",
+        "Eva Longoria",
+        "Chloé Sweetlove",
+        "Andrés Velencoso"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "American History X",
+      "slug": "american-history-x",
+      "year": 1998,
+      "rating": 3,
+      "average": 4.17,
+      "genres": [
+        "Drama"
+      ],
+      "directors": [
+        "Tony Kaye"
+      ],
+      "cast": [
+        "Edward Norton",
+        "Edward Furlong",
+        "Beverly D'Angelo",
+        "Jennifer Lien",
+        "Ethan Suplee"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Singin’ in the Rain",
+      "slug": "singin-in-the-rain",
+      "year": 1952,
+      "rating": 4.5,
+      "average": 4.35,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "directors": [
+        "Stanley Donen",
+        "Gene Kelly"
+      ],
+      "cast": [
+        "Gene Kelly",
+        "Donald O'Connor",
+        "Debbie Reynolds",
+        "Jean Hagen",
+        "Millard Mitchell"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Mystic River",
+      "slug": "mystic-river",
+      "year": 2003,
+      "rating": 3,
+      "average": 3.87,
+      "genres": [
+        "Mystery",
+        "Drama",
+        "Thriller",
+        "Crime"
+      ],
+      "directors": [
+        "Clint Eastwood"
+      ],
+      "cast": [
+        "Sean Penn",
+        "Tim Robbins",
+        "Kevin Bacon",
+        "Laurence Fishburne",
+        "Marcia Gay Harden"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "A Streetcar Named Desire",
+      "slug": "a-streetcar-named-desire",
+      "year": 1951,
+      "rating": 4.5,
+      "average": 4,
+      "genres": [
+        "Drama"
+      ],
+      "directors": [
+        "Elia Kazan"
+      ],
+      "cast": [
+        "Vivien Leigh",
+        "Marlon Brando",
+        "Kim Hunter",
+        "Karl Malden",
+        "Rudy Bond"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Casablanca",
+      "slug": "casablanca",
+      "year": 1942,
+      "rating": 4,
+      "average": 4.28,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "directors": [
+        "Michael Curtiz"
+      ],
+      "cast": [
+        "Humphrey Bogart",
+        "Ingrid Bergman",
+        "Paul Henreid",
+        "Claude Rains",
+        "Conrad Veidt"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Anna Karenina",
+      "slug": "anna-karenina-2012",
+      "year": 2012,
+      "rating": 2.5,
+      "average": 3.58,
+      "genres": [
+        "Romance",
+        "History",
+        "Drama"
+      ],
+      "directors": [
+        "Joe Wright"
+      ],
+      "cast": [
+        "Keira Knightley",
+        "Jude Law",
+        "Aaron Taylor-Johnson",
+        "Matthew Macfadyen",
+        "Eric MacLennan"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Romeo + Juliet",
+      "slug": "romeo-juliet-1996",
+      "year": 1996,
+      "rating": 4.5,
+      "average": 3.48,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "directors": [
+        "Baz Luhrmann"
+      ],
+      "cast": [
+        "Leonardo DiCaprio",
+        "Claire Danes",
+        "Jesse Bradford",
+        "Vondie Curtis-Hall",
+        "Brian Dennehy"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Birdcage",
+      "slug": "the-birdcage",
+      "year": 1996,
+      "rating": 4.5,
+      "average": 3.94,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "directors": [
+        "Mike Nichols"
+      ],
+      "cast": [
+        "Robin Williams",
+        "Gene Hackman",
+        "Nathan Lane",
+        "Dianne Wiest",
+        "Dan Futterman"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Princess Bride",
+      "slug": "the-princess-bride",
+      "year": 1987,
+      "rating": 4.5,
+      "average": 4.1,
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Comedy",
+        "Romance"
+      ],
+      "directors": [
+        "Rob Reiner"
+      ],
+      "cast": [
+        "Cary Elwes",
+        "Robin Wright",
+        "Mandy Patinkin",
+        "Chris Sarandon",
+        "Christopher Guest"
+      ],
+      "entries": 2
+    },
+    {
+      "title": "Practical Magic",
+      "slug": "practical-magic",
+      "year": 1998,
+      "rating": 3.5,
+      "average": 3.52,
+      "genres": [
+        "Fantasy",
+        "Comedy",
+        "Romance"
+      ],
+      "directors": [
+        "Griffin Dunne"
+      ],
+      "cast": [
+        "Sandra Bullock",
+        "Nicole Kidman",
+        "Stockard Channing",
+        "Dianne Wiest",
+        "Goran Višnjić"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Invite",
+      "slug": "the-invite-2026",
+      "year": 2026,
+      "rating": 4,
+      "average": 3.91,
+      "genres": [
+        "Romance",
+        "Drama",
+        "Comedy"
+      ],
+      "directors": [
+        "Olivia Wilde"
+      ],
+      "cast": [
+        "Olivia Wilde",
+        "Seth Rogen",
+        "Penélope Cruz",
+        "Edward Norton"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Michael",
+      "slug": "michael-2026",
+      "year": 2026,
+      "rating": 4,
+      "average": 3.6,
+      "genres": [
+        "Music",
+        "Drama"
+      ],
+      "directors": [
+        "Antoine Fuqua"
+      ],
+      "cast": [
+        "Jaafar Jackson",
+        "Colman Domingo",
+        "Nia Long",
+        "Juliano Krue Valdi",
+        "KeiLyn Durrel Jones"
+      ],
+      "entries": 2
+    },
+    {
+      "title": "Obsession",
+      "slug": "obsession-2025",
+      "year": 2025,
+      "rating": 3,
+      "average": 4.04,
+      "genres": [
+        "Thriller",
+        "Horror"
+      ],
+      "directors": [
+        "Curry Barker"
+      ],
+      "cast": [
+        "Michael Johnston",
+        "Inde Navarrette",
+        "Cooper Tomlinson",
+        "Megan Lawless",
+        "Andy Richter"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Uptown Girls",
+      "slug": "uptown-girls",
+      "year": 2003,
+      "rating": 4.5,
+      "average": 4.05,
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "directors": [
+        "Boaz Yakin"
+      ],
+      "cast": [
+        "Brittany Murphy",
+        "Dakota Fanning",
+        "Marley Shelton",
+        "Donald Faison",
+        "Jesse Spencer"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Devil’s Mouth",
+      "slug": "the-devils-mouth",
+      "year": 2026,
+      "rating": 1.5,
+      "average": 1.75,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "directors": [
+        "Jeff Wadlow"
+      ],
+      "cast": [
+        "Kathryn Newton",
+        "Lana Condor",
+        "Nico Hiraga",
+        "Gavin Casalegno",
+        "Tommi Rose"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Party Girl",
+      "slug": "party-girl-1995",
+      "year": 1995,
+      "rating": 4,
+      "average": 3.7,
+      "genres": [
+        "Drama",
+        "Romance",
+        "Comedy"
+      ],
+      "directors": [
+        "Daisy von Scherler Mayer"
+      ],
+      "cast": [
+        "Parker Posey",
+        "Anthony DeSando",
+        "Guillermo Díaz",
+        "Donna Mitchell",
+        "Liev Schreiber"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Ocean’s Thirteen",
+      "slug": "oceans-thirteen",
+      "year": 2007,
+      "rating": 2.5,
+      "average": 3.45,
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
+      "directors": [
+        "Steven Soderbergh"
+      ],
+      "cast": [
+        "George Clooney",
+        "Brad Pitt",
+        "Al Pacino",
+        "Matt Damon",
+        "Don Cheadle"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Spider-Man: Brand New Day",
+      "slug": "spider-man-brand-new-day",
+      "year": 2026,
+      "rating": 3.5,
+      "average": 4.02,
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "directors": [
+        "Destin Daniel Cretton"
+      ],
+      "cast": [
+        "Tom Holland",
+        "Sadie Sink",
+        "Tramell Tillman",
+        "Zendaya",
+        "Jacob Batalon"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Ocean’s Twelve",
+      "slug": "oceans-twelve",
+      "year": 2004,
+      "rating": 3,
+      "average": 3.39,
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
+      "directors": [
+        "Steven Soderbergh"
+      ],
+      "cast": [
+        "George Clooney",
+        "Julia Roberts",
+        "Brad Pitt",
+        "Matt Damon",
+        "Catherine Zeta-Jones"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Ocean’s Eleven",
+      "slug": "oceans-eleven-2001",
+      "year": 2001,
+      "rating": 3.5,
+      "average": 3.95,
+      "genres": [
+        "Thriller",
+        "Crime"
+      ],
+      "directors": [
+        "Steven Soderbergh"
+      ],
+      "cast": [
+        "George Clooney",
+        "Brad Pitt",
+        "Andy Garcia",
+        "Matt Damon",
+        "Julia Roberts"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "I Am Legend",
+      "slug": "i-am-legend",
+      "year": 2007,
+      "rating": 3.5,
+      "average": 3.49,
+      "genres": [
+        "Drama",
+        "Thriller",
+        "Science Fiction"
+      ],
+      "directors": [
+        "Francis Lawrence"
+      ],
+      "cast": [
+        "Will Smith",
+        "Alice Braga",
+        "Charlie Tahan",
+        "Dash Mihok",
+        "Salli Richardson-Whitfield"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Scary Movie",
+      "slug": "scary-movie-2026",
+      "year": 2026,
+      "rating": 2.5,
+      "average": 2.32,
+      "genres": [
+        "Comedy"
+      ],
+      "directors": [
+        "Michael Tiddes"
+      ],
+      "cast": [
+        "Anna Faris",
+        "Regina Hall",
+        "Marlon Wayans",
+        "Shawn Wayans",
+        "Olivia Rose Keegan"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Odyssey",
+      "slug": "the-odyssey-2026",
+      "year": 2026,
+      "rating": 4.5,
+      "average": 4.33,
+      "genres": [
+        "Adventure",
+        "Action",
+        "Fantasy"
+      ],
+      "directors": [
+        "Christopher Nolan"
+      ],
+      "cast": [
+        "Matt Damon",
+        "Tom Holland",
+        "Anne Hathaway",
+        "Robert Pattinson",
+        "Himesh Patel"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Speak No Evil",
+      "slug": "speak-no-evil-2024",
+      "year": 2024,
+      "rating": 2,
+      "average": 3.26,
+      "genres": [
+        "Thriller",
+        "Horror"
+      ],
+      "directors": [
+        "James Watkins"
+      ],
+      "cast": [
+        "James McAvoy",
+        "Mackenzie Davis",
+        "Scoot McNairy",
+        "Aisling Franciosi",
+        "Alix West Lefler"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Menu",
+      "slug": "the-menu-2022",
+      "year": 2022,
+      "rating": 3.5,
+      "average": 3.53,
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "directors": [
+        "Mark Mylod"
+      ],
+      "cast": [
+        "Anya Taylor-Joy",
+        "Ralph Fiennes",
+        "Nicholas Hoult",
+        "Janet McTeer",
+        "Paul Adelstein"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Double Take",
+      "slug": "the-double-take",
+      "year": 2026,
+      "rating": 3,
+      "average": 3.05,
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "directors": [
+        "Grayson Dolan",
+        "Ethan Dolan"
+      ],
+      "cast": [
+        "Grayson Dolan",
+        "Ethan Dolan",
+        "Joe Nelms",
+        "Korey Fudge",
+        "Karim Kas"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Bikeriders",
+      "slug": "the-bikeriders",
+      "year": 2023,
+      "rating": 2,
+      "average": 3.35,
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "directors": [
+        "Jeff Nichols"
+      ],
+      "cast": [
+        "Jodie Comer",
+        "Austin Butler",
+        "Tom Hardy",
+        "Michael Shannon",
+        "Mike Faist"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Katie Says Goodbye",
+      "slug": "katie-says-goodbye",
+      "year": 2016,
+      "rating": 2,
+      "average": 3.04,
+      "genres": [
+        "Drama"
+      ],
+      "directors": [
+        "Wayne Roberts"
+      ],
+      "cast": [
+        "Olivia Cooke",
+        "Mireille Enos",
+        "Christopher Abbott",
+        "Jim Belushi",
+        "Mary Steenburgen"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Master",
+      "slug": "the-master-2012",
+      "year": 2012,
+      "rating": 3.5,
+      "average": 3.97,
+      "genres": [
+        "Drama"
+      ],
+      "directors": [
+        "Paul Thomas Anderson"
+      ],
+      "cast": [
+        "Joaquin Phoenix",
+        "Philip Seymour Hoffman",
+        "Amy Adams",
+        "Rami Malek",
+        "Laura Dern"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Hell of a Summer",
+      "slug": "hell-of-a-summer",
+      "year": 2023,
+      "rating": 2,
+      "average": 2.71,
+      "genres": [
+        "Horror",
+        "Comedy",
+        "Mystery"
+      ],
+      "directors": [
+        "Billy Bryk",
+        "Finn Wolfhard"
+      ],
+      "cast": [
+        "Finn Wolfhard",
+        "Billy Bryk",
+        "Fred Hechinger",
+        "Abby Quinn",
+        "Krista Nazaire"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Voicemails for Isabelle",
+      "slug": "voicemails-for-isabelle",
+      "year": 2026,
+      "rating": 3,
+      "average": 3.48,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Drama"
+      ],
+      "directors": [
+        "Leah McKendrick"
+      ],
+      "cast": [
+        "Zoey Deutch",
+        "Nick Robinson",
+        "Harry Shum Jr.",
+        "Leah McKendrick",
+        "Ciara Bravo"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Inherent Vice",
+      "slug": "inherent-vice",
+      "year": 2014,
+      "rating": 4,
+      "average": 3.59,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Mystery"
+      ],
+      "directors": [
+        "Paul Thomas Anderson"
+      ],
+      "cast": [
+        "Joaquin Phoenix",
+        "Josh Brolin",
+        "Owen Wilson",
+        "Katherine Waterston",
+        "Reese Witherspoon"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Sixth Sense",
+      "slug": "the-sixth-sense",
+      "year": 1999,
+      "rating": 4,
+      "average": 4.12,
+      "genres": [
+        "Thriller",
+        "Mystery",
+        "Horror",
+        "Drama"
+      ],
+      "directors": [
+        "M. Night Shyamalan"
+      ],
+      "cast": [
+        "Bruce Willis",
+        "Haley Joel Osment",
+        "Toni Collette",
+        "Olivia Williams",
+        "Trevor Morgan"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "2001: A Space Odyssey",
+      "slug": "2001-a-space-odyssey",
+      "year": 1968,
+      "rating": 3.5,
+      "average": 4.22,
+      "genres": [
+        "Science Fiction",
+        "Adventure",
+        "Mystery"
+      ],
+      "directors": [
+        "Stanley Kubrick"
+      ],
+      "cast": [
+        "Keir Dullea",
+        "Gary Lockwood",
+        "William Sylvester",
+        "Douglas Rain",
+        "Daniel Richter"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Project Hail Mary",
+      "slug": "project-hail-mary",
+      "year": 2026,
+      "rating": 4,
+      "average": 4.31,
+      "genres": [
+        "Comedy",
+        "Science Fiction",
+        "Adventure"
+      ],
+      "directors": [
+        "Phil Lord",
+        "Christopher Miller"
+      ],
+      "cast": [
+        "Ryan Gosling",
+        "James Ortiz",
+        "Sandra Hüller",
+        "Lionel Boyce",
+        "Milana Vayntrub"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Drama",
+      "slug": "the-drama",
+      "year": 2026,
+      "rating": 3.5,
+      "average": 3.62,
+      "genres": [
+        "Romance",
+        "Drama",
+        "Comedy"
+      ],
+      "directors": [
+        "Kristoffer Borgli"
+      ],
+      "cast": [
+        "Zendaya",
+        "Robert Pattinson",
+        "Alana Haim",
+        "Mamoudou Athie",
+        "Hailey Benton Gates"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Until Dawn",
+      "slug": "until-dawn-2025",
+      "year": 2025,
+      "rating": 2,
+      "average": 2.52,
+      "genres": [
+        "Mystery",
+        "Horror"
+      ],
+      "directors": [
+        "David F. Sandberg"
+      ],
+      "cast": [
+        "Ella Rubin",
+        "Michael Cimino",
+        "Odessa A'zion",
+        "Ji-young Yoo",
+        "Belmont Cameli"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Fallen Angels",
+      "slug": "fallen-angels",
+      "year": 1995,
+      "rating": 5,
+      "average": 4.16,
+      "genres": [
+        "Crime",
+        "Romance",
+        "Action"
+      ],
+      "directors": [
+        "Wong Kar-Wai"
+      ],
+      "cast": [
+        "Leon Lai Ming",
+        "Michele Reis",
+        "Takeshi Kaneshiro",
+        "Charlie Yeung Choi-Nei",
+        "Karen Mok Man-Wai"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Chungking Express",
+      "slug": "chungking-express",
+      "year": 1994,
+      "rating": 4.5,
+      "average": 4.27,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "directors": [
+        "Wong Kar-Wai"
+      ],
+      "cast": [
+        "Brigitte Lin",
+        "Takeshi Kaneshiro",
+        "Tony Leung Chiu-wai",
+        "Faye Wong",
+        "Valerie Chow"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Pretty Woman",
+      "slug": "pretty-woman",
+      "year": 1990,
+      "rating": 4.5,
+      "average": 3.73,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "directors": [
+        "Garry Marshall"
+      ],
+      "cast": [
+        "Julia Roberts",
+        "Richard Gere",
+        "Ralph Bellamy",
+        "Jason Alexander",
+        "Laura San Giacomo"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Spectacular Now",
+      "slug": "the-spectacular-now",
+      "year": 2013,
+      "rating": 3.5,
+      "average": 3.2,
+      "genres": [
+        "Romance",
+        "Drama",
+        "Comedy"
+      ],
+      "directors": [
+        "James Ponsoldt"
+      ],
+      "cast": [
+        "Miles Teller",
+        "Shailene Woodley",
+        "Masam Holden",
+        "Kaitlyn Dever",
+        "Brie Larson"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Mirror Has Two Faces",
+      "slug": "the-mirror-has-two-faces",
+      "year": 1996,
+      "rating": 3,
+      "average": 3.37,
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Drama"
+      ],
+      "directors": [
+        "Barbra Streisand"
+      ],
+      "cast": [
+        "Barbra Streisand",
+        "Jeff Bridges",
+        "Pierce Brosnan",
+        "Lauren Bacall",
+        "Mimi Rogers"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Mother’s Day",
+      "slug": "mothers-day-2016",
+      "year": 2016,
+      "rating": 3,
+      "average": 2.4,
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Drama"
+      ],
+      "directors": [
+        "Garry Marshall"
+      ],
+      "cast": [
+        "Jennifer Aniston",
+        "Kate Hudson",
+        "Julia Roberts",
+        "Jason Sudeikis",
+        "Britt Robertson"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "I Used to Be Funny",
+      "slug": "i-used-to-be-funny",
+      "year": 2023,
+      "rating": 2.5,
+      "average": 3.5,
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "directors": [
+        "Ally Pankiw"
+      ],
+      "cast": [
+        "Rachel Sennott",
+        "Olga Petsa",
+        "Jason Jones",
+        "Sabrina Jalees",
+        "Caleb Hearon"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Weapons",
+      "slug": "weapons-2025",
+      "year": 2025,
+      "rating": 3.5,
+      "average": 3.57,
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "directors": [
+        "Zach Cregger"
+      ],
+      "cast": [
+        "Julia Garner",
+        "Josh Brolin",
+        "Alden Ehrenreich",
+        "Austin Abrams",
+        "Benedict Wong"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Materialists",
+      "slug": "materialists",
+      "year": 2025,
+      "rating": 1.5,
+      "average": 2.88,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "directors": [
+        "Celine Song"
+      ],
+      "cast": [
+        "Dakota Johnson",
+        "Chris Evans",
+        "Pedro Pascal",
+        "Zoë Winters",
+        "Marin Ireland"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Bardot",
+      "slug": "bardot",
+      "year": 2025,
+      "rating": 3,
+      "average": 3.33,
+      "genres": [
+        "Documentary"
+      ],
+      "directors": [
+        "Alain Berliner",
+        "Elora Thevenet"
+      ],
+      "cast": [
+        "Brigitte Bardot",
+        "Josephine Thiesen",
+        "Ester Expósito",
+        "Naomi Campbell",
+        "Gaia Weiss"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "City of God",
+      "slug": "city-of-god",
+      "year": 2002,
+      "rating": 4.5,
+      "average": 4.58,
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "directors": [
+        "Fernando Meirelles"
+      ],
+      "cast": [
+        "Alexandre Rodrigues",
+        "Leandro Firmino",
+        "Phellipe Haagensen",
+        "Douglas Silva",
+        "Jonathan Haagensen"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Darjeeling Limited",
+      "slug": "the-darjeeling-limited",
+      "year": 2007,
+      "rating": 4,
+      "average": 3.86,
+      "genres": [
+        "Comedy",
+        "Adventure",
+        "Drama"
+      ],
+      "directors": [
+        "Wes Anderson"
+      ],
+      "cast": [
+        "Owen Wilson",
+        "Adrien Brody",
+        "Jason Schwartzman",
+        "Amara Karan",
+        "Wallace Wolodarsky"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Americana",
+      "slug": "americana-2023",
+      "year": 2023,
+      "rating": 2.5,
+      "average": 2.91,
+      "genres": [
+        "Western",
+        "Crime",
+        "Comedy"
+      ],
+      "directors": [
+        "Tony Tost"
+      ],
+      "cast": [
+        "Sydney Sweeney",
+        "Paul Walter Hauser",
+        "Halsey",
+        "Simon Rex",
+        "Eric Dane"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Maze Runner",
+      "slug": "the-maze-runner",
+      "year": 2014,
+      "rating": 3.5,
+      "average": 3.6,
+      "genres": [
+        "Science Fiction",
+        "Thriller",
+        "Action",
+        "Mystery"
+      ],
+      "directors": [
+        "Wes Ball"
+      ],
+      "cast": [
+        "Dylan O'Brien",
+        "Kaya Scodelario",
+        "Thomas Brodie-Sangster",
+        "Ki Hong Lee",
+        "Will Poulter"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Train Dreams",
+      "slug": "train-dreams",
+      "year": 2025,
+      "rating": 4,
+      "average": 4.08,
+      "genres": [
+        "Drama"
+      ],
+      "directors": [
+        "Clint Bentley"
+      ],
+      "cast": [
+        "Joel Edgerton",
+        "Felicity Jones",
+        "Nathaniel Arcand",
+        "Clifton Collins Jr.",
+        "John Diehl"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Back to the Future",
+      "slug": "back-to-the-future",
+      "year": 1985,
+      "rating": 4.5,
+      "average": 4.22,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Science Fiction"
+      ],
+      "directors": [
+        "Robert Zemeckis"
+      ],
+      "cast": [
+        "Michael J. Fox",
+        "Christopher Lloyd",
+        "Crispin Glover",
+        "Lea Thompson",
+        "Claudia Wells"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Red Rocket",
+      "slug": "red-rocket-2021",
+      "year": 2021,
+      "rating": 3.5,
+      "average": 3.82,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "directors": [
+        "Sean Baker"
+      ],
+      "cast": [
+        "Simon Rex",
+        "Suzanna Son",
+        "Bree Elrod",
+        "Ethan Darbone",
+        "Brenda Deiss"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Mulholland Drive",
+      "slug": "mulholland-drive",
+      "year": 2001,
+      "rating": 2.5,
+      "average": 4.26,
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "directors": [
+        "David Lynch"
+      ],
+      "cast": [
+        "Naomi Watts",
+        "Laura Harring",
+        "Justin Theroux",
+        "Ann Miller",
+        "Mark Pellegrino"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Florida Project",
+      "slug": "the-florida-project",
+      "year": 2017,
+      "rating": 4.5,
+      "average": 4.09,
+      "genres": [
+        "Drama"
+      ],
+      "directors": [
+        "Sean Baker"
+      ],
+      "cast": [
+        "Brooklynn Prince",
+        "Bria Vinaite",
+        "Willem Dafoe",
+        "Christopher Rivera",
+        "Valeria Cotto"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Emperor’s New Groove",
+      "slug": "the-emperors-new-groove",
+      "year": 2000,
+      "rating": 3.5,
+      "average": 3.94,
+      "genres": [
+        "Comedy",
+        "Adventure",
+        "Animation",
+        "Family",
+        "Fantasy"
+      ],
+      "directors": [
+        "Mark Dindal"
+      ],
+      "cast": [
+        "David Spade",
+        "John Goodman",
+        "Eartha Kitt",
+        "Patrick Warburton",
+        "Wendie Malick"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Dead Man’s Wire",
+      "slug": "dead-mans-wire",
+      "year": 2025,
+      "rating": 3,
+      "average": 3.39,
+      "genres": [
+        "Crime",
+        "Thriller",
+        "Drama"
+      ],
+      "directors": [
+        "Gus Van Sant"
+      ],
+      "cast": [
+        "Bill Skarsgård",
+        "Dacre Montgomery",
+        "Al Pacino",
+        "Colman Domingo",
+        "Myha'la"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Just My Luck",
+      "slug": "just-my-luck-2006",
+      "year": 2006,
+      "rating": 4,
+      "average": 3.01,
+      "genres": [
+        "Fantasy",
+        "Comedy",
+        "Romance"
+      ],
+      "directors": [
+        "Donald Petrie"
+      ],
+      "cast": [
+        "Lindsay Lohan",
+        "Chris Pine",
+        "Samaire Armstrong",
+        "Bree Turner",
+        "Faizon Love"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Somewhere",
+      "slug": "somewhere",
+      "year": 2010,
+      "rating": 4,
+      "average": 3.41,
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "directors": [
+        "Sofia Coppola"
+      ],
+      "cast": [
+        "Stephen Dorff",
+        "Elle Fanning",
+        "Chris Pontius",
+        "Laura Chiatti",
+        "Lala Sloatman"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Bling Ring",
+      "slug": "the-bling-ring",
+      "year": 2013,
+      "rating": 4,
+      "average": 3.06,
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "directors": [
+        "Sofia Coppola"
+      ],
+      "cast": [
+        "Katie Chang",
+        "Emma Watson",
+        "Taissa Farmiga",
+        "Claire Julien",
+        "Israel Broussard"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Pretty Lethal",
+      "slug": "pretty-lethal",
+      "year": 2026,
+      "rating": 1.5,
+      "average": 2.67,
+      "genres": [
+        "Action",
+        "Thriller",
+        "Horror"
+      ],
+      "directors": [
+        "Vicky Jewson"
+      ],
+      "cast": [
+        "Maddie Ziegler",
+        "Lana Condor",
+        "Iris Apatow",
+        "Millicent Simmonds",
+        "Avantika"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The King of Comedy",
+      "slug": "the-king-of-comedy",
+      "year": 1982,
+      "rating": 3.5,
+      "average": 4.24,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "directors": [
+        "Martin Scorsese"
+      ],
+      "cast": [
+        "Robert De Niro",
+        "Jerry Lewis",
+        "Diahnne Abbott",
+        "Sandra Bernhard",
+        "Shelley Hack"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Hercules",
+      "slug": "hercules-1997",
+      "year": 1997,
+      "rating": 3.5,
+      "average": 3.86,
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Romance",
+        "Comedy",
+        "Fantasy",
+        "Family"
+      ],
+      "directors": [
+        "Ron Clements",
+        "John Musker"
+      ],
+      "cast": [
+        "Tate Donovan",
+        "Josh Keaton",
+        "Roger Bart",
+        "Danny DeVito",
+        "James Woods"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "St Trinian’s",
+      "slug": "st-trinians",
+      "year": 2007,
+      "rating": 4.5,
+      "average": 3.48,
+      "genres": [
+        "Family",
+        "Comedy"
+      ],
+      "directors": [
+        "Oliver Parker",
+        "Barnaby Thompson"
+      ],
+      "cast": [
+        "Talulah Riley",
+        "Rupert Everett",
+        "Gemma Arterton",
+        "Colin Firth",
+        "Lena Headey"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "American Graffiti",
+      "slug": "american-graffiti",
+      "year": 1973,
+      "rating": 3,
+      "average": 3.73,
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "directors": [
+        "George Lucas"
+      ],
+      "cast": [
+        "Richard Dreyfuss",
+        "Ron Howard",
+        "Paul Le Mat",
+        "Charles Martin Smith",
+        "Cindy Williams"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Frozen",
+      "slug": "frozen-2013",
+      "year": 2013,
+      "rating": 3,
+      "average": 3.55,
+      "genres": [
+        "Fantasy",
+        "Animation",
+        "Adventure",
+        "Family"
+      ],
+      "directors": [
+        "Chris Buck",
+        "Jennifer Lee"
+      ],
+      "cast": [
+        "Kristen Bell",
+        "Idina Menzel",
+        "Jonathan Groff",
+        "Josh Gad",
+        "Santino Fontana"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Spy Who Dumped Me",
+      "slug": "the-spy-who-dumped-me",
+      "year": 2018,
+      "rating": 2.5,
+      "average": 2.79,
+      "genres": [
+        "Comedy",
+        "Adventure",
+        "Action"
+      ],
+      "directors": [
+        "Susanna Fogel"
+      ],
+      "cast": [
+        "Mila Kunis",
+        "Kate McKinnon",
+        "Justin Theroux",
+        "Sam Heughan",
+        "Lolly Adefope"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Se7en",
+      "slug": "se7en",
+      "year": 1995,
+      "rating": 4,
+      "average": 4.39,
+      "genres": [
+        "Mystery",
+        "Crime",
+        "Thriller"
+      ],
+      "directors": [
+        "David Fincher"
+      ],
+      "cast": [
+        "Morgan Freeman",
+        "Brad Pitt",
+        "Gwyneth Paltrow",
+        "Kevin Spacey",
+        "John Cassini"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Fall Guy",
+      "slug": "the-fall-guy-2024",
+      "year": 2024,
+      "rating": 1.5,
+      "average": 3.41,
+      "genres": [
+        "Action",
+        "Romance",
+        "Comedy"
+      ],
+      "directors": [
+        "David Leitch"
+      ],
+      "cast": [
+        "Ryan Gosling",
+        "Emily Blunt",
+        "Aaron Taylor-Johnson",
+        "Hannah Waddingham",
+        "Teresa Palmer"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Twilight Saga: Breaking Dawn – Part 1",
+      "slug": "the-twilight-saga-breaking-dawn-part-1",
+      "year": 2011,
+      "rating": 4,
+      "average": 2.78,
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Romance"
+      ],
+      "directors": [
+        "Bill Condon"
+      ],
+      "cast": [
+        "Kristen Stewart",
+        "Robert Pattinson",
+        "Taylor Lautner",
+        "Billy Burke",
+        "Peter Facinelli"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Saturday Night",
+      "slug": "saturday-night-2024",
+      "year": 2024,
+      "rating": 3.5,
+      "average": 3.48,
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "directors": [
+        "Jason Reitman"
+      ],
+      "cast": [
+        "Gabriel LaBelle",
+        "Rachel Sennott",
+        "Cory Michael Smith",
+        "Ella Hunt",
+        "Dylan O'Brien"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Mulan",
+      "slug": "mulan",
+      "year": 1998,
+      "rating": 4.5,
+      "average": 4.18,
+      "genres": [
+        "Family",
+        "Animation",
+        "Adventure"
+      ],
+      "directors": [
+        "Tony Bancroft",
+        "Barry Cook"
+      ],
+      "cast": [
+        "Ming-Na Wen",
+        "Eddie Murphy",
+        "BD Wong",
+        "Miguel Ferrer",
+        "Harvey Fierstein"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Before Sunrise",
+      "slug": "before-sunrise",
+      "year": 1995,
+      "rating": 4,
+      "average": 4.29,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "directors": [
+        "Richard Linklater"
+      ],
+      "cast": [
+        "Ethan Hawke",
+        "Julie Delpy",
+        "Andrea Eckert",
+        "Hanno Pöschl",
+        "Karl Bruckschwaiger"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Scream 7",
+      "slug": "scream-7",
+      "year": 2026,
+      "rating": 2,
+      "average": 2.2,
+      "genres": [
+        "Horror",
+        "Crime",
+        "Mystery"
+      ],
+      "directors": [
+        "Kevin Williamson"
+      ],
+      "cast": [
+        "Neve Campbell",
+        "Isabel May",
+        "Courteney Cox",
+        "Jasmin Savoy Brown",
+        "Mason Gooding"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Training Day",
+      "slug": "training-day",
+      "year": 2001,
+      "rating": 4,
+      "average": 4.06,
+      "genres": [
+        "Crime",
+        "Action",
+        "Drama"
+      ],
+      "directors": [
+        "Antoine Fuqua"
+      ],
+      "cast": [
+        "Denzel Washington",
+        "Ethan Hawke",
+        "Scott Glenn",
+        "Tom Berenger",
+        "Harris Yulin"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Roses",
+      "slug": "the-roses-2025",
+      "year": 2025,
+      "rating": 3.5,
+      "average": 3.41,
+      "genres": [
+        "Romance",
+        "Drama",
+        "Comedy"
+      ],
+      "directors": [
+        "Jay Roach"
+      ],
+      "cast": [
+        "Olivia Colman",
+        "Benedict Cumberbatch",
+        "Andy Samberg",
+        "Kate McKinnon",
+        "Belinda Bromilow"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Three Billboards Outside Ebbing, Missouri",
+      "slug": "three-billboards-outside-ebbing-missouri",
+      "year": 2017,
+      "rating": 3.5,
+      "average": 4.07,
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "directors": [
+        "Martin McDonagh"
+      ],
+      "cast": [
+        "Frances McDormand",
+        "Woody Harrelson",
+        "Sam Rockwell",
+        "Abbie Cornish",
+        "Lucas Hedges"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Overboard",
+      "slug": "overboard",
+      "year": 1987,
+      "rating": 2.5,
+      "average": 3.26,
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "directors": [
+        "Garry Marshall"
+      ],
+      "cast": [
+        "Goldie Hawn",
+        "Kurt Russell",
+        "Edward Herrmann",
+        "Mike Hagerty",
+        "Katherine Helmond"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "This Is Where I Leave You",
+      "slug": "this-is-where-i-leave-you",
+      "year": 2014,
+      "rating": 4,
+      "average": 3.25,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "directors": [
+        "Shawn Levy"
+      ],
+      "cast": [
+        "Jason Bateman",
+        "Tina Fey",
+        "Jane Fonda",
+        "Adam Driver",
+        "Rose Byrne"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Housemaid",
+      "slug": "the-housemaid-2025",
+      "year": 2025,
+      "rating": 2,
+      "average": 3.04,
+      "genres": [
+        "Thriller",
+        "Mystery"
+      ],
+      "directors": [
+        "Paul Feig"
+      ],
+      "cast": [
+        "Sydney Sweeney",
+        "Amanda Seyfried",
+        "Brandon Sklenar",
+        "Michele Morrone",
+        "Indiana Elle"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Moment",
+      "slug": "the-moment-2026",
+      "year": 2026,
+      "rating": 3,
+      "average": 3.42,
+      "genres": [
+        "Music",
+        "Comedy",
+        "Thriller"
+      ],
+      "directors": [
+        "Aidan Zamiri"
+      ],
+      "cast": [
+        "Charli xcx",
+        "Alexander Skarsgård",
+        "Rosanna Arquette",
+        "Hailey Benton Gates",
+        "Jamie Demetriou"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Dazed and Confused",
+      "slug": "dazed-and-confused",
+      "year": 1993,
+      "rating": 3.5,
+      "average": 3.89,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "directors": [
+        "Richard Linklater"
+      ],
+      "cast": [
+        "Jason London",
+        "Matthew McConaughey",
+        "Joey Lauren Adams",
+        "Rory Cochrane",
+        "Wiley Wiggins"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Babyteeth",
+      "slug": "babyteeth",
+      "year": 2019,
+      "rating": 4,
+      "average": 3.74,
+      "genres": [
+        "Drama",
+        "Romance",
+        "Comedy"
+      ],
+      "directors": [
+        "Shannon Murphy"
+      ],
+      "cast": [
+        "Eliza Scanlen",
+        "Toby Wallace",
+        "Essie Davis",
+        "Ben Mendelsohn",
+        "Eugene Gilfedder"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Incendies",
+      "slug": "incendies",
+      "year": 2010,
+      "rating": 5,
+      "average": 4.46,
+      "genres": [
+        "Mystery",
+        "Drama",
+        "War"
+      ],
+      "directors": [
+        "Denis Villeneuve"
+      ],
+      "cast": [
+        "Lubna Azabal",
+        "Mélissa Désormeaux-Poulin",
+        "Maxim Gaudette",
+        "Rémy Girard",
+        "Allen Altman"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Maestro",
+      "slug": "maestro-2023",
+      "year": 2023,
+      "rating": 3.5,
+      "average": 3.15,
+      "genres": [
+        "Drama",
+        "Music",
+        "Romance"
+      ],
+      "directors": [
+        "Bradley Cooper"
+      ],
+      "cast": [
+        "Carey Mulligan",
+        "Bradley Cooper",
+        "Matt Bomer",
+        "Vincenzo Amato",
+        "Greg Hildreth"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Singers",
+      "slug": "the-singers-2025",
+      "year": 2025,
+      "rating": 4.5,
+      "average": 3.63,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Music"
+      ],
+      "directors": [
+        "Sam A. Davis"
+      ],
+      "cast": [
+        "Michael Young",
+        "Chris Smither",
+        "Will Harrington",
+        "Judah Kelly",
+        "Matt Corcoran"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "BlacKkKlansman",
+      "slug": "blackkklansman",
+      "year": 2018,
+      "rating": 4,
+      "average": 3.95,
+      "genres": [
+        "Drama",
+        "History",
+        "Crime"
+      ],
+      "directors": [
+        "Spike Lee"
+      ],
+      "cast": [
+        "John David Washington",
+        "Adam Driver",
+        "Topher Grace",
+        "Laura Harrier",
+        "Alec Baldwin"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "I Could Never Be Your Woman",
+      "slug": "i-could-never-be-your-woman",
+      "year": 2007,
+      "rating": 2.5,
+      "average": 2.74,
+      "genres": [
+        "Drama",
+        "Comedy",
+        "Romance"
+      ],
+      "directors": [
+        "Amy Heckerling"
+      ],
+      "cast": [
+        "Michelle Pfeiffer",
+        "Paul Rudd",
+        "Saoirse Ronan",
+        "Stacey Dash",
+        "Sarah Alexander"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Pursuit of Happyness",
+      "slug": "the-pursuit-of-happyness",
+      "year": 2006,
+      "rating": 3.5,
+      "average": 4.03,
+      "genres": [
+        "Drama"
+      ],
+      "directors": [
+        "Gabriele Muccino"
+      ],
+      "cast": [
+        "Will Smith",
+        "Jaden Smith",
+        "Thandiwe Newton",
+        "Brian Howe",
+        "James Karen"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "What to Expect When You’re Expecting",
+      "slug": "what-to-expect-when-youre-expecting",
+      "year": 2012,
+      "rating": 3,
+      "average": 2.8,
+      "genres": [
+        "Drama",
+        "Comedy",
+        "Romance"
+      ],
+      "directors": [
+        "Kirk Jones"
+      ],
+      "cast": [
+        "Cameron Diaz",
+        "Jennifer Lopez",
+        "Elizabeth Banks",
+        "Chace Crawford",
+        "Brooklyn Decker"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Wuthering Heights",
+      "slug": "wuthering-heights-2026",
+      "year": 2026,
+      "rating": 4,
+      "average": 2.74,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "directors": [
+        "Emerald Fennell"
+      ],
+      "cast": [
+        "Margot Robbie",
+        "Jacob Elordi",
+        "Hong Chau",
+        "Shazad Latif",
+        "Alison Oliver"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Love Me Love Me",
+      "slug": "love-me-love-me",
+      "year": 2026,
+      "rating": 1.5,
+      "average": 1.51,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "directors": [
+        "Roger Kumble"
+      ],
+      "cast": [
+        "Pepe Barroso",
+        "Mia Jenkins",
+        "Luca Melucci",
+        "Andrea Guo",
+        "Michelangelo Vizzini"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Just Go with It",
+      "slug": "just-go-with-it",
+      "year": 2011,
+      "rating": 5,
+      "average": 3.3,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "directors": [
+        "Dennis Dugan"
+      ],
+      "cast": [
+        "Adam Sandler",
+        "Jennifer Aniston",
+        "Brooklyn Decker",
+        "Nicole Kidman",
+        "Nick Swardson"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Neighbors",
+      "slug": "neighbors-2014",
+      "year": 2014,
+      "rating": 4,
+      "average": 2.93,
+      "genres": [
+        "Comedy"
+      ],
+      "directors": [
+        "Nicholas Stoller"
+      ],
+      "cast": [
+        "Seth Rogen",
+        "Zac Efron",
+        "Rose Byrne",
+        "Dave Franco",
+        "Christopher Mintz-Plasse"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "21 Jump Street",
+      "slug": "21-jump-street",
+      "year": 2012,
+      "rating": 3,
+      "average": 3.65,
+      "genres": [
+        "Crime",
+        "Action",
+        "Comedy"
+      ],
+      "directors": [
+        "Phil Lord",
+        "Christopher Miller"
+      ],
+      "cast": [
+        "Jonah Hill",
+        "Channing Tatum",
+        "Brie Larson",
+        "Dave Franco",
+        "Rob Riggle"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Zootopia 2",
+      "slug": "zootopia-2",
+      "year": 2025,
+      "rating": 4,
+      "average": 3.66,
+      "genres": [
+        "Adventure",
+        "Family",
+        "Comedy",
+        "Animation",
+        "Mystery"
+      ],
+      "directors": [
+        "Jared Bush",
+        "Byron Howard"
+      ],
+      "cast": [
+        "Ginnifer Goodwin",
+        "Jason Bateman",
+        "Ke Huy Quan",
+        "Fortune Feimster",
+        "Andy Samberg"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Dog Day Afternoon",
+      "slug": "dog-day-afternoon",
+      "year": 1975,
+      "rating": 3.5,
+      "average": 4.31,
+      "genres": [
+        "Thriller",
+        "Crime",
+        "Drama"
+      ],
+      "directors": [
+        "Sidney Lumet"
+      ],
+      "cast": [
+        "Al Pacino",
+        "John Cazale",
+        "Charles Durning",
+        "Chris Sarandon",
+        "James Broderick"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "A Guide to Recognizing Your Saints",
+      "slug": "a-guide-to-recognizing-your-saints",
+      "year": 2006,
+      "rating": 4.5,
+      "average": 3.55,
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "directors": [
+        "Dito Montiel"
+      ],
+      "cast": [
+        "Robert Downey Jr.",
+        "Shia LaBeouf",
+        "Chazz Palminteri",
+        "Dianne Wiest",
+        "Channing Tatum"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Queen & Slim",
+      "slug": "queen-slim",
+      "year": 2019,
+      "rating": 3.5,
+      "average": 3.72,
+      "genres": [
+        "Romance",
+        "Crime",
+        "Drama"
+      ],
+      "directors": [
+        "Melina Matsoukas"
+      ],
+      "cast": [
+        "Daniel Kaluuya",
+        "Jodie Turner-Smith",
+        "Bokeem Woodbine",
+        "Sturgill Simpson",
+        "Flea"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Send Help",
+      "slug": "send-help",
+      "year": 2026,
+      "rating": 3,
+      "average": 3.3,
+      "genres": [
+        "Thriller",
+        "Horror",
+        "Comedy"
+      ],
+      "directors": [
+        "Sam Raimi"
+      ],
+      "cast": [
+        "Rachel McAdams",
+        "Dylan O'Brien",
+        "Edyll Ismail",
+        "Xavier Samuel",
+        "Dennis Haysbert"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Booksmart",
+      "slug": "booksmart",
+      "year": 2019,
+      "rating": 4,
+      "average": 3.69,
+      "genres": [
+        "Comedy"
+      ],
+      "directors": [
+        "Olivia Wilde"
+      ],
+      "cast": [
+        "Kaitlyn Dever",
+        "Beanie Feldstein",
+        "Jessica Williams",
+        "Jason Sudeikis",
+        "Lisa Kudrow"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Licorice Pizza",
+      "slug": "licorice-pizza",
+      "year": 2021,
+      "rating": 4,
+      "average": 3.53,
+      "genres": [
+        "Drama",
+        "Romance",
+        "Comedy"
+      ],
+      "directors": [
+        "Paul Thomas Anderson"
+      ],
+      "cast": [
+        "Alana Haim",
+        "Cooper Hoffman",
+        "Sean Penn",
+        "Tom Waits",
+        "Bradley Cooper"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "People We Meet on Vacation",
+      "slug": "people-we-meet-on-vacation",
+      "year": 2026,
+      "rating": 2.5,
+      "average": 3.19,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "directors": [
+        "Brett Haley"
+      ],
+      "cast": [
+        "Emily Bader",
+        "Tom Blyth",
+        "Sarah Catherine Hook",
+        "Jameela Jamil",
+        "Miles Heizer"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Call Me by Your Name",
+      "slug": "call-me-by-your-name",
+      "year": 2017,
+      "rating": 4,
+      "average": 3.85,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "directors": [
+        "Luca Guadagnino"
+      ],
+      "cast": [
+        "Timothée Chalamet",
+        "Armie Hammer",
+        "Michael Stuhlbarg",
+        "Amira Casar",
+        "Esther Garrel"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Sorry to Bother You",
+      "slug": "sorry-to-bother-you",
+      "year": 2018,
+      "rating": 3.5,
+      "average": 3.73,
+      "genres": [
+        "Fantasy",
+        "Science Fiction",
+        "Comedy"
+      ],
+      "directors": [
+        "Boots Riley"
+      ],
+      "cast": [
+        "LaKeith Stanfield",
+        "Tessa Thompson",
+        "Jermaine Fowler",
+        "Omari Hardwick",
+        "Terry Crews"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Rain Man",
+      "slug": "rain-man",
+      "year": 1988,
+      "rating": 3,
+      "average": 3.9,
+      "genres": [
+        "Drama"
+      ],
+      "directors": [
+        "Barry Levinson"
+      ],
+      "cast": [
+        "Dustin Hoffman",
+        "Tom Cruise",
+        "Valeria Golino",
+        "Gerald R. Molen",
+        "Jack Murdock"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Fear and Loathing in Las Vegas",
+      "slug": "fear-and-loathing-in-las-vegas",
+      "year": 1998,
+      "rating": 3.5,
+      "average": 3.76,
+      "genres": [
+        "Drama",
+        "Comedy",
+        "Adventure"
+      ],
+      "directors": [
+        "Terry Gilliam"
+      ],
+      "cast": [
+        "Johnny Depp",
+        "Benicio del Toro",
+        "Tobey Maguire",
+        "Michael Lee Gogin",
+        "Larry Cedar"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "HIS & HERS",
+      "slug": "his-hers-2026",
+      "year": 2026,
+      "rating": 1.5,
+      "average": 3.66,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "directors": [
+        "William Oldroyd",
+        "Anja Marquardt"
+      ],
+      "cast": [
+        "Tessa Thompson",
+        "Jon Bernthal",
+        "Pablo Schreiber",
+        "Marin Ireland",
+        "Sunita Mani"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Atonement",
+      "slug": "atonement",
+      "year": 2007,
+      "rating": 3.5,
+      "average": 4.03,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "directors": [
+        "Joe Wright"
+      ],
+      "cast": [
+        "James McAvoy",
+        "Keira Knightley",
+        "Saoirse Ronan",
+        "Romola Garai",
+        "Vanessa Redgrave"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Adventureland",
+      "slug": "adventureland",
+      "year": 2009,
+      "rating": 3,
+      "average": 3.32,
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Drama"
+      ],
+      "directors": [
+        "Greg Mottola"
+      ],
+      "cast": [
+        "Jesse Eisenberg",
+        "Kristen Stewart",
+        "Martin Starr",
+        "Kristen Wiig",
+        "Bill Hader"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Marie Antoinette",
+      "slug": "marie-antoinette-2006",
+      "year": 2006,
+      "rating": 4,
+      "average": 3.74,
+      "genres": [
+        "History",
+        "Drama"
+      ],
+      "directors": [
+        "Sofia Coppola"
+      ],
+      "cast": [
+        "Kirsten Dunst",
+        "Jason Schwartzman",
+        "Steve Coogan",
+        "Judy Davis",
+        "Rip Torn"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Jawbreaker",
+      "slug": "jawbreaker",
+      "year": 1999,
+      "rating": 1.5,
+      "average": 3.42,
+      "genres": [
+        "Comedy",
+        "Thriller",
+        "Crime"
+      ],
+      "directors": [
+        "Darren Stein"
+      ],
+      "cast": [
+        "Rose McGowan",
+        "Rebecca Gayheart",
+        "Julie Benz",
+        "Judy Greer",
+        "Pam Grier"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Prestige",
+      "slug": "the-prestige",
+      "year": 2006,
+      "rating": 3,
+      "average": 4.31,
+      "genres": [
+        "Science Fiction",
+        "Drama",
+        "Mystery"
+      ],
+      "directors": [
+        "Christopher Nolan"
+      ],
+      "cast": [
+        "Hugh Jackman",
+        "Christian Bale",
+        "Michael Caine",
+        "Piper Perabo",
+        "Rebecca Hall"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Internship",
+      "slug": "the-internship",
+      "year": 2013,
+      "rating": 2.5,
+      "average": 2.91,
+      "genres": [
+        "Comedy"
+      ],
+      "directors": [
+        "Shawn Levy"
+      ],
+      "cast": [
+        "Vince Vaughn",
+        "Owen Wilson",
+        "Rose Byrne",
+        "Aasif Mandvi",
+        "Max Minghella"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Natural Born Killers",
+      "slug": "natural-born-killers",
+      "year": 1994,
+      "rating": 4,
+      "average": 3.67,
+      "genres": [
+        "Drama",
+        "Thriller",
+        "Crime"
+      ],
+      "directors": [
+        "Oliver Stone"
+      ],
+      "cast": [
+        "Woody Harrelson",
+        "Juliette Lewis",
+        "Robert Downey Jr.",
+        "Tommy Lee Jones",
+        "Tom Sizemore"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Mermaids",
+      "slug": "mermaids",
+      "year": 1990,
+      "rating": 4,
+      "average": 3.66,
+      "genres": [
+        "Drama",
+        "Romance",
+        "Comedy"
+      ],
+      "directors": [
+        "Richard Benjamin"
+      ],
+      "cast": [
+        "Cher",
+        "Bob Hoskins",
+        "Winona Ryder",
+        "Michael Schoeffling",
+        "Christina Ricci"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Wedding Crashers",
+      "slug": "wedding-crashers",
+      "year": 2005,
+      "rating": 3,
+      "average": 3.2,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "directors": [
+        "David Dobkin"
+      ],
+      "cast": [
+        "Owen Wilson",
+        "Vince Vaughn",
+        "Christopher Walken",
+        "Rachel McAdams",
+        "Isla Fisher"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Gremlins",
+      "slug": "gremlins",
+      "year": 1984,
+      "rating": 3.5,
+      "average": 3.64,
+      "genres": [
+        "Fantasy",
+        "Comedy",
+        "Horror"
+      ],
+      "directors": [
+        "Joe Dante"
+      ],
+      "cast": [
+        "Zach Galligan",
+        "Phoebe Cates",
+        "Hoyt Axton",
+        "Frances Lee McCain",
+        "Corey Feldman"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "A Knight’s Tale",
+      "slug": "a-knights-tale",
+      "year": 2001,
+      "rating": 3.5,
+      "average": 3.68,
+      "genres": [
+        "Drama",
+        "Romance",
+        "Action",
+        "Adventure"
+      ],
+      "directors": [
+        "Brian Helgeland"
+      ],
+      "cast": [
+        "Heath Ledger",
+        "Rufus Sewell",
+        "Shannyn Sossamon",
+        "Paul Bettany",
+        "Laura Fraser"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Hamnet",
+      "slug": "hamnet",
+      "year": 2025,
+      "rating": 5,
+      "average": 4.2,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "directors": [
+        "Chloé Zhao"
+      ],
+      "cast": [
+        "Jessie Buckley",
+        "Paul Mescal",
+        "Emily Watson",
+        "Joe Alwyn",
+        "Jacobi Jupe"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Mike and Dave Need Wedding Dates",
+      "slug": "mike-and-dave-need-wedding-dates",
+      "year": 2016,
+      "rating": 2.5,
+      "average": 2.58,
+      "genres": [
+        "Comedy"
+      ],
+      "directors": [
+        "Jake Szymanski"
+      ],
+      "cast": [
+        "Zac Efron",
+        "Anna Kendrick",
+        "Adam Devine",
+        "Aubrey Plaza",
+        "Sam Richardson"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Wake Up Dead Man",
+      "slug": "wake-up-dead-man",
+      "year": 2025,
+      "rating": 3,
+      "average": 3.78,
+      "genres": [
+        "Comedy",
+        "Thriller",
+        "Mystery"
+      ],
+      "directors": [
+        "Rian Johnson"
+      ],
+      "cast": [
+        "Daniel Craig",
+        "Josh O'Connor",
+        "Glenn Close",
+        "Josh Brolin",
+        "Mila Kunis"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Requiem for a Dream",
+      "slug": "requiem-for-a-dream",
+      "year": 2000,
+      "rating": 4,
+      "average": 4.11,
+      "genres": [
+        "Drama"
+      ],
+      "directors": [
+        "Darren Aronofsky"
+      ],
+      "cast": [
+        "Ellen Burstyn",
+        "Jared Leto",
+        "Jennifer Connelly",
+        "Marlon Wayans",
+        "Christopher McDonald"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "The Monkey",
+      "slug": "the-monkey-2025",
+      "year": 2025,
+      "rating": 2.5,
+      "average": 2.59,
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "directors": [
+        "Osgood Perkins"
+      ],
+      "cast": [
+        "Theo James",
+        "Tatiana Maslany",
+        "Christian Convery",
+        "Colin O'Brien",
+        "Adam Scott"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Lady Bird",
+      "slug": "lady-bird",
+      "year": 2017,
+      "rating": 3,
+      "average": 3.81,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "directors": [
+        "Greta Gerwig"
+      ],
+      "cast": [
+        "Saoirse Ronan",
+        "Laurie Metcalf",
+        "Tracy Letts",
+        "Lucas Hedges",
+        "Timothée Chalamet"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Labyrinth",
+      "slug": "labyrinth",
+      "year": 1986,
+      "rating": 3.5,
+      "average": 3.78,
+      "genres": [
+        "Adventure",
+        "Family",
+        "Fantasy"
+      ],
+      "directors": [
+        "Jim Henson"
+      ],
+      "cast": [
+        "David Bowie",
+        "Jennifer Connelly",
+        "Toby Froud",
+        "Shelley Thompson",
+        "Christopher Malcolm"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Drop Dead Gorgeous",
+      "slug": "drop-dead-gorgeous",
+      "year": 1999,
+      "rating": 4,
+      "average": 3.88,
+      "genres": [
+        "Comedy"
+      ],
+      "directors": [
+        "Michael Patrick Jann"
+      ],
+      "cast": [
+        "Kirsten Dunst",
+        "Ellen Barkin",
+        "Denise Richards",
+        "Kirstie Alley",
+        "Allison Janney"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "All Good Things",
+      "slug": "all-good-things",
+      "year": 2010,
+      "rating": 2.5,
+      "average": 2.86,
+      "genres": [
+        "Romance",
+        "Mystery",
+        "Thriller"
+      ],
+      "directors": [
+        "Andrew Jarecki"
+      ],
+      "cast": [
+        "Ryan Gosling",
+        "Kirsten Dunst",
+        "Frank Langella",
+        "Lily Rabe",
+        "Philip Baker Hall"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Endings, Beginnings",
+      "slug": "endings-beginnings",
+      "year": 2019,
+      "rating": 2,
+      "average": 2.42,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "directors": [
+        "Drake Doremus"
+      ],
+      "cast": [
+        "Shailene Woodley",
+        "Jamie Dornan",
+        "Sebastian Stan",
+        "Matthew Gray Gubler",
+        "Lindsay Sloane"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Frances Ha",
+      "slug": "frances-ha",
+      "year": 2012,
+      "rating": 4,
+      "average": 4.03,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "directors": [
+        "Noah Baumbach"
+      ],
+      "cast": [
+        "Greta Gerwig",
+        "Mickey Sumner",
+        "Michael Zegen",
+        "Adam Driver",
+        "Charlotte d'Amboise"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Yes, God, Yes",
+      "slug": "yes-god-yes-2019",
+      "year": 2019,
+      "rating": 3,
+      "average": 2.88,
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "directors": [
+        "Karen Maine"
+      ],
+      "cast": [
+        "Natalia Dyer",
+        "Timothy Simons",
+        "Wolfgang Novogratz",
+        "Francesca Reale",
+        "Susan Blackwell"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Beautiful Boy",
+      "slug": "beautiful-boy-2018",
+      "year": 2018,
+      "rating": 5,
+      "average": 4.1,
+      "genres": [
+        "Drama"
+      ],
+      "directors": [
+        "Felix van Groeningen"
+      ],
+      "cast": [
+        "Steve Carell",
+        "Timothée Chalamet",
+        "Maura Tierney",
+        "Amy Ryan",
+        "Christian Convery"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Suspiria",
+      "slug": "suspiria-2018",
+      "year": 2018,
+      "rating": 3,
+      "average": 3.73,
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Drama"
+      ],
+      "directors": [
+        "Luca Guadagnino"
+      ],
+      "cast": [
+        "Dakota Johnson",
+        "Tilda Swinton",
+        "Mia Goth",
+        "Angela Winkler",
+        "Ingrid Caven"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Game Night",
+      "slug": "game-night",
+      "year": 2018,
+      "rating": 3,
+      "average": 3.51,
+      "genres": [
+        "Mystery",
+        "Comedy",
+        "Crime"
+      ],
+      "directors": [
+        "John Francis Daley",
+        "Jonathan Goldstein"
+      ],
+      "cast": [
+        "Jason Bateman",
+        "Rachel McAdams",
+        "Kyle Chandler",
+        "Sharon Horgan",
+        "Billy Magnussen"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Fargo",
+      "slug": "fargo",
+      "year": 1996,
+      "rating": 4,
+      "average": 4.12,
+      "genres": [
+        "Crime",
+        "Comedy",
+        "Drama",
+        "Thriller"
+      ],
+      "directors": [
+        "Joel Coen"
+      ],
+      "cast": [
+        "Frances McDormand",
+        "William H. Macy",
+        "Steve Buscemi",
+        "Peter Stormare",
+        "Harve Presnell"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Juno",
+      "slug": "juno",
+      "year": 2007,
+      "rating": 4,
+      "average": 3.74,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Drama"
+      ],
+      "directors": [
+        "Jason Reitman"
+      ],
+      "cast": [
+        "Elliot Page",
+        "Michael Cera",
+        "Jennifer Garner",
+        "Jason Bateman",
+        "J.K. Simmons"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Point Break",
+      "slug": "point-break",
+      "year": 1991,
+      "rating": 4,
+      "average": 3.78,
+      "genres": [
+        "Thriller",
+        "Action",
+        "Crime"
+      ],
+      "directors": [
+        "Kathryn Bigelow"
+      ],
+      "cast": [
+        "Patrick Swayze",
+        "Keanu Reeves",
+        "Lori Petty",
+        "Gary Busey",
+        "John C. McGinley"
+      ],
+      "entries": 1
+    },
+    {
+      "title": "Aquamarine",
+      "slug": "aquamarine",
+      "year": 2006,
+      "rating": 4,
+      "average": 3.43,
+      "genres": [
+        "Fantasy",
+        "Comedy",
+        "Family",
+        "Romance"
+      ],
+      "directors": [
+        "Elizabeth Allen Rosenbaum"
+      ],
+      "cast": [
+        "Emma Roberts",
+        "JoJo",
+        "Sara Paxton",
+        "Jake McDorman",
+        "Arielle Kebbel"
+      ],
+      "entries": 1
+    }
+  ],
+  "method": {
+    "comparison": "232 distinct films; latest logged 2026 rating versus the two-decimal weighted average displayed by Letterboxd on 8 December 2026.",
+    "counts": "Viewing counts include all 240 diary entries. Each film can have multiple genres or directors.",
+    "averages": "Group rating averages count distinct films once, using the latest logged rating. Genre rankings require 10 films; director and actor rankings require 3 films.",
+    "actors": "First five cast names listed by Letterboxd for each film. Counts include voice performances; not all credited actors."
+  }
+}
